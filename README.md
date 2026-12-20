@@ -33,9 +33,10 @@ AtCoderの学習において、自分の実力に合った問題選びや、AI�
 - テストの追加
 - ## 起動方法
 
-bash
+```bash
 pip install -r requirements.txt
 streamlit run atcoder_app.py
+```
 
 起動後、AtCoder IDを入力してください。
 基本機能はOpenAI APIキーなしで利用できます。
